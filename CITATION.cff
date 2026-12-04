@@ -2,22 +2,22 @@ cff-version: 1.2.0
 message: "If you use IML, please cite it as below."
 title: "IML (I-Lang Machine Layer)"
 abstract: >-
-  IML (I-Lang Machine Layer) is a machine form of I-Lang v4.x
-  operation chains and, since version 0.5, of whole I-Lang documents, with
-  fixed-width codes derived from the I-Lang canon at a pinned commit. Version 0.2 fixes the supported subset (one linear operation
+  IML (I-Lang Machine Layer) is a machine form of iLang v4.x
+  operation chains and, since version 0.5, of whole iLang documents, with
+  fixed-width codes derived from the iLang canon at a pinned commit. Version 0.2 fixes the supported subset (one linear operation
   chain), the registry derivation and its digest, the grammar and its
-  segmentation rule, the message header, the canonical I-Lang print, the
-  round-trip law at the AST level, and six error codes taken from the I-Lang
+  segmentation rule, the message header, the canonical iLang print, the
+  round-trip law at the AST level, and six error codes taken from the iLang
   specification, and ships a reference codec, golden and malformed corpora and
   a measurement report. Version 0.3 changes the surface only: ASCII marks
   (@ for a target or an entity reference, $ for OUT, one space between
   operations) and a document form that carries one header for many chains;
   the registry, the AST, the round-trip law and the error codes are unchanged.
-  Version 0.4 adds the two flow forms the I-Lang canon defines for operation
+  Version 0.4 adds the two flow forms the iLang canon defines for operation
   chains, the batch shorthand [BATC:VERB] and multi-line chains, and records
   that conditionals, parallel groups, DAGs, error handling and retry are not
   operation-chain syntax in the canon and therefore not in IML.
-  Version 0.5 carries whole I-Lang documents: the declaration names of the
+  Version 0.5 carries whole iLang documents: the declaration names of the
   canon get two-character codes derived like the verb roots, the block
   structure of a declaration becomes explicit line structure, an operation
   line in a declaration body is coded as a chain, and what the canon does not
@@ -27,7 +27,7 @@ abstract: >-
   commit, carries 50 declaration codes and is named by the #iml/0.6/ header,
   and the 0.5 registry file is frozen as the one a 0.5 header names.
   IML registers no verb, modifier key, entity or declaration of its own and is
-  not part of the I-Lang canon.
+  not part of the iLang canon.
 type: software
 authors:
   - given-names: "Long Quan"
@@ -41,7 +41,7 @@ license: MIT
 version: "0.6.2"
 date-released: 2026-11-27
 keywords:
-  - I-Lang
+  - iLang
   - machine layer
   - AI communication protocol
   - AI-to-AI communication
