@@ -4,7 +4,7 @@
 ::STATE{@SPEC, canon:ilang-ai/ilang-spec, canon_pin:d1d4367, canon_commit:d1d436733373c6342a74d4865348761320138613, canon_version:v5.0.11}
 ::STATE{@SPEC, registers_nothing:true, verbs_derived:88, aliases_derived:13, keys_derived:49, entities_derived:25, declarations_derived:50, tolerated_annotations:2, digest_prefix:ba5fde00dd69}
 ::STATE{@SPEC, supersedes:SPEC-IML-0.5.md, change:one_declaration_and_a_registry_file, owner_decision:A_2026-11-08, adds:::EXCLUDE_code_EX+registry_0.6+header_0.6, reads:0.6_0.5_0.4_0.3, grammar_unchanged:true}
-::STATE{@SPEC, authors:Long_Quan_Zhu(Max/@SUN)+Claude_Fable_5.1(@FABLE), orcid:0009-0004-4540-8082}
+::STATE{@SPEC, authors:iLang_Inc.+Claude_Fable_5.1(@FABLE)}
 
 Purpose: 0.6 follows the canon. On 2026-11-08 the canon registered one structural declaration, `::EXCLUDE`, through the §1.5 DECL-COUNT amendment channel (ilang-spec 5.0.11, 33 structural declarations), and `MODULE::MEMORY` gained a COMPLETE line that writes it. IML registers nothing of its own, so the declaration reaches IML the only way it can: a new registry file derived from the canon at the new pin, and a header that names it. Everything else in `SPEC-IML-0.5.md` stands: the grammar, the shapes, the body lines, the laws, the errors, the measurement. This document states only what 0.6 changes.
 
