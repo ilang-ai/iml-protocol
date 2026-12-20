@@ -1,5 +1,7 @@
 # IML: iLang Machine Layer
 
+[![iLang in use](https://ilang.ai/api/pulse-badge)](https://ilang.ai/pulse/)
+
 **What iLang is.** iLang is I Language, the native language of AI; in human terms, a protocol. The full statement is on [ilang.ai](https://ilang.ai/faq/).
 
 A machine form of iLang v4.x operation chains and, since 0.5, of whole iLang documents, with fixed-width codes derived from the canon, designed to be compiled from and decompiled back to readable iLang. IML (I-Lang Machine Layer) sits under iLang, which carries the meaning, and rides inside whatever transport carries the message. It replaces neither.
